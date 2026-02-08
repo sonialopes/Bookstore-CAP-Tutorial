@@ -1,0 +1,3 @@
+book_ID,ID,number,createdAt,createdBy,modifiedAt,modifiedBy
+45158831-6c64-4e2d-899d-c8e7c4eedb05,21373177-0b61-4add-95a1-375ae50122b6,12,2020-06-24T00:00:00.000Z,createdBy.19t5x@example.net,2011-12-19T00:00:00.000Z,modifiedBy.19t5x@example.com
+45158831-6c64-4e2d-899d-c8e7c4eedb05,21373189-34de-42d6-8ed7-16083278f0c3,19,2010-08-05T00:00:00.000Z,createdBy.19t5y@example.org,2017-06-28T00:00:00.000Z,modifiedBy.19t5y@example.net
