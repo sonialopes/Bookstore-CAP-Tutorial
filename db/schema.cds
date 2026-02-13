@@ -12,8 +12,20 @@ entity Books : cuid, managed {
     publishedAt : Date;
     pages       : Integer;
     price       : Decimal(9, 2);
+    stock       : Integer;
+    status      : Association to BookStatus;
     Chapters    : Composition of many Chapters
                       on Chapters.book = $self;
+}
+
+entity BookStatus {
+    key code        : String(1) enum {
+            Availiable = 'A';
+            Low_Stock = 'L';
+            Unavailiable = 'U';
+        }
+        criticality : Integer;
+        displayText : String
 }
 
 entity Authors : cuid, managed {
